@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backend_assignment | Dashboard</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+    <div class="background-animation"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <h1 class="brand small">Backend_assignment</h1>
+            <div class="user-controls">
+                <span id="user-display" class="user-display">Loading...</span>
+                <button id="logout-btn" class="btn outline-btn small-btn">Disconnect</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <header class="dashboard-header">
+            <h2 class="gradient-text">Active Tasks</h2>
+            <button id="new-task-btn" class="btn primary-btn small-btn">+ New Task</button>
+        </header>
+
+        <div id="tasks-grid" class="tasks-grid">
+            <!-- Tasks will be injected here via JS -->
+            <div class="glass-card skeleton">
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line short"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Task Creation Modal -->
+    <div class="modal-overlay" id="task-modal" style="display: none;">
+        <div class="glass-modal">
+            <h3>Establish New Task</h3>
+            <form id="task-form">
+                <div class="input-container">
+                    <input type="text" id="task-title" required placeholder="Task Title">
+                </div>
+                <div class="input-container">
+                    <input type="text" id="task-desc" placeholder="Description">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn outline-btn" id="close-modal-btn">Cancel</button>
+                    <button type="submit" class="btn primary-btn" id="submit-task-btn">Create</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="../static/app.js"></script>
+</body>
+
+</html>
